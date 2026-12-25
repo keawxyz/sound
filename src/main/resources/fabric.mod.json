@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "makethesound",
+  "version": "1.0.0",
+  "name": "Make The Sound",
+  "description": "Make the sound with your own voice before the game lets you do it.",
+  "environment": "client",
+  "entrypoints": {
+    "main": ["com.makethesound.MakeTheSound"],
+    "client": ["com.makethesound.client.MakeTheSoundClient"]
+  },
+  "mixins": ["makethesound.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
